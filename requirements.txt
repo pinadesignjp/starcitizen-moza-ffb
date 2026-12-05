@@ -1,0 +1,4 @@
+# Tested with Python 3.12 and grpcio 1.85.4 / grpcio-tools 1.85.4 / protobuf 7.36.2.
+grpcio~=1.85
+grpcio-tools~=1.85
+protobuf~=7.36

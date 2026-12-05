@@ -1,0 +1,26 @@
+# Telemetry schema and generated stubs: not ours to redistribute - setup.ps1 fetches/generates them.
+sc_telemetry_v1.proto
+*_pb2.py
+*_pb2_grpc.py
+
+# MOZA SDK files: download from MOZA (https://mozaracing.com/pages/sdk).
+*.dll
+MOZA_SDK*/
+
+# Captures, dumps and flight recordings can contain your in-game balance, IDs and location.
+*.jsonl
+*.txt
+!requirements.txt
+recordings/
+moza_dump.txt
+
+# Python / editors
+__pycache__/
+*.pyc
+.venv/
+venv/
+.vscode/
+.idea/
+
+# MOZA's DLL log (can contain your paths/device info)
+*.log
